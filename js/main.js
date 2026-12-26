@@ -19,3 +19,14 @@ if (menuButton && navigation) {
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
+\n// Encerra a abertura animada sem atrasar o carregamento do conteúdo.
+const launchScreen = document.querySelector("#app-launch");
+if (launchScreen) {
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const closeLaunch = () => {
+    launchScreen.classList.add("is-leaving");
+    window.setTimeout(() => launchScreen.remove(), 650);
+  };
+  if (reducedMotion) closeLaunch();
+  else window.setTimeout(closeLaunch, 2250);
+}
