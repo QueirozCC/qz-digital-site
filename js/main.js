@@ -19,14 +19,19 @@ if (menuButton && navigation) {
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
-\n// Encerra a abertura animada sem atrasar o carregamento do conteúdo.
+\n// Mantém a abertura até o site terminar de carregar e respeita a animação mínima.
 const launchScreen = document.querySelector("#app-launch");
 if (launchScreen) {
+  const launchStartedAt = performance.now();
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const closeLaunch = () => {
-    launchScreen.classList.add("is-leaving");
-    window.setTimeout(() => launchScreen.remove(), 650);
+    const minimumDuration = reducedMotion ? 0 : 2250;
+    const remaining = Math.max(0, minimumDuration - (performance.now() - launchStartedAt));
+    window.setTimeout(() => {
+      launchScreen.classList.add("is-leaving");
+      window.setTimeout(() => launchScreen.remove(), 650);
+    }, remaining);
   };
-  if (reducedMotion) closeLaunch();
-  else window.setTimeout(closeLaunch, 2250);
+  if (document.readyState === "complete") closeLaunch();
+  else window.addEventListener("load", closeLaunch, { once: true });
 }
