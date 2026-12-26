@@ -3,8 +3,8 @@
 <desc id="desc">Logomarca QZ Digital. Dados, Automação e Inteligência Artificial.</desc>
 <g>
   <path fill="#101B32" fill-rule="evenodd" d="M118 20a91 91 0 1 0 0 182a91 91 0 0 0 0-182Zm0 35a56 56 0 1 1 0 112a56 56 0 0 1 0-112Z"/>
-  <path fill="#101B32" d="m105 108 93 94h40l-94-94z"/>
-  <path fill="#159BC8" d="M179 20h172v18l-103 113h103v34H179v-18l104-113H198z"/>
+  
+  <path fill="#159BC8" d="M179 20h172v18l-103 113h103v34H179v-18l104-113H198z"/><path fill="#101B32" d="m105 108 93 94h40l-94-94z"/>
   <path fill="#101B32" d="M391 19h4v174h-4z"/>
   <text x="430" y="119" fill="#101B32" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="400" letter-spacing="1">QZ DIGITAL</text>
   <text x="430" y="169" fill="#101B32" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" letter-spacing="0">DADOS • AUTOMAÇÃO • INTELIGÊNCIA ARTIFICIAL</text>
