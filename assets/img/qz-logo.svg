@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-labelledby="title desc">
+<title id="title">QZ Digital</title><desc id="desc">Monograma QZ azul-marinho e azul tecnológico com assinatura Dados, Automação e Inteligência Artificial.</desc>
+<defs><linearGradient id="tech" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#159BC8"/><stop offset="1" stop-color="#087FB2"/></linearGradient></defs>
+<g transform="translate(8 12)">
+<path fill="#101B32" fill-rule="evenodd" d="M88 8a78 78 0 1 0 51 137l-26-27a43 43 0 1 1 12-32h36A78 78 0 0 0 88 8Z"/>
+<path fill="#101B32" d="m95 91 71 72h-45L69 111Z"/>
+<path fill="url(#tech)" d="M151 8h154v32l-99 88h99v34H151v-31l100-89h-78Z"/>
+</g>
+<path d="M338 25v140" stroke="#101B32" stroke-width="3"/>
+<text x="370" y="91" fill="#101B32" font-family="Montserrat,Arial,sans-serif" font-size="65" font-weight="500" letter-spacing="1">QZ DIGITAL</text>
+<text x="372" y="127" fill="#101B32" font-family="Arial,sans-serif" font-size="18" letter-spacing=".5">DADOS <tspan fill="#159BC8">•</tspan> AUTOMAÇÃO <tspan fill="#159BC8">•</tspan> INTELIGÊNCIA ARTIFICIAL</text>
+</svg>
