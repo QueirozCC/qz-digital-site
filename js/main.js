@@ -19,7 +19,7 @@ if (menuButton && navigation) {
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
-\n// Mantém a abertura até o site terminar de carregar e respeita a animação mínima.
+// Mantém a abertura até o site terminar de carregar e respeita a animação mínima.
 const launchScreen = document.querySelector("#app-launch");
 if (launchScreen) {
   const launchStartedAt = performance.now();
