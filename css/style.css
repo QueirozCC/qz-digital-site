@@ -47,3 +47,20 @@
 .portfolio-link:hover{color:#0b789d}
 .portfolio-disclaimer{margin:24px 0 0;color:#8793a3;font-size:10px;line-height:1.7}
 @media(max-width:680px){.portfolio-grid{grid-template-columns:1fr;gap:18px}.portfolio-visual{height:205px;padding:17px}.portfolio-body{padding:20px}.portfolio-body>p{min-height:0}.portfolio-meta{align-items:flex-start;flex-wrap:wrap}.portfolio-body h3{font-size:19px}}
+
+/* App launch — desenho do símbolo oficial QZ */
+.app-launch{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:var(--navy);opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease}
+.app-launch.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+.launch-content{display:flex;flex-direction:column;align-items:center;gap:0;padding:24px;text-align:center}
+.launch-mark{width:min(220px,54vw);height:auto;overflow:visible}
+.launch-mark path{fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400}
+.launch-mark .draw-q{stroke:#F5F7FA;animation:logo-draw 1.05s cubic-bezier(.65,0,.35,1) .12s forwards,logo-fill .35s ease 1.08s forwards}
+.launch-mark .draw-z{stroke:#159BC8;animation:logo-draw 1.05s cubic-bezier(.65,0,.35,1) .38s forwards,logo-fill-blue .35s ease 1.34s forwards}
+.launch-tagline{margin-top:13px;color:#F5F7FA;font:700 11px var(--font);letter-spacing:2px;opacity:0;animation:launch-fade .45s ease 1.35s forwards}
+.launch-tagline i{color:#159BC8;font-style:normal}
+.launch-caption{margin-top:25px;color:#91a2b8;font:600 8px var(--font);letter-spacing:2.2px;opacity:0;animation:launch-fade .45s ease 1.55s forwards}
+@keyframes logo-draw{to{stroke-dashoffset:0}}
+@keyframes logo-fill{to{fill:#F5F7FA;stroke:#F5F7FA}}
+@keyframes logo-fill-blue{to{fill:#159BC8;stroke:#159BC8}}
+@keyframes launch-fade{to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.app-launch{transition:none}.launch-mark path{animation:none!important;stroke-dashoffset:0;fill:currentColor}.launch-mark .draw-q{fill:#F5F7FA;stroke:#F5F7FA}.launch-mark .draw-z{fill:#159BC8;stroke:#159BC8}.launch-tagline,.launch-caption{animation:none;opacity:1}}
