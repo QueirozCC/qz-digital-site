@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 285" role="img" aria-labelledby="title"><title id="title">Símbolo QZ</title><path fill="#F5F7FA" stroke="#F5F7FA" stroke-width="0.7" stroke-linejoin="round" d="M 98 132 L 190 224 L 236 224 L 143 132 Z M 87 45 L 66 52 L 54 59 L 40 71 L 29 86 L 21 104 L 18 122 L 19 141 L 23 156 L 34 176 L 48 190 L 67 201 L 91 207 L 123 207 L 143 202 L 145 200 L 120 175 L 88 173 L 72 165 L 63 156 L 56 145 L 53 135 L 53 118 L 58 104 L 74 86 L 90 78 L 118 75 L 138 80 L 148 86 L 161 100 L 167 118 L 165 135 L 187 157 L 195 142 L 200 122 L 197 95 L 190 80 L 179 66 L 157 51 L 126 43 Z"/><path fill="#159BC8" stroke="#159BC8" stroke-width="0.7" stroke-linejoin="round" d="M 171 43 L 187 54 L 204 74 L 280 75 L 198 167 L 238 207 L 341 206 L 340 174 L 238 173 L 340 59 L 340 43 Z"/><text x="190" y="270" text-anchor="middle" fill="#F5F7FA" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="600" letter-spacing="2.2">DADOS • AUTOMAÇÃO • IA</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 285" role="img" aria-labelledby="title">
+  <title id="title">Símbolo QZ Digital</title>
+  <path fill="#F5F7FA" fill-rule="evenodd" d="
+    M 190 124
+    C 190 169.3 153.3 206 108 206
+    C 62.7 206 26 169.3 26 124
+    C 26 78.7 62.7 42 108 42
+    C 153.3 42 190 78.7 190 124 Z
+    M 146 124
+    C 146 103 129 86 108 86
+    C 87 86 70 103 70 124
+    C 70 145 87 162 108 162
+    C 129 162 146 145 146 124 Z"/>
+  <path fill="#F5F7FA" d="
+    M 111 137
+    C 115 133 121 133 125 137
+    L 203 215
+    C 207 219 207 225 203 229
+    C 199 233 193 233 189 229
+    L 111 151
+    C 107 147 107 141 111 137 Z"/>
+  <path fill="#159BC8" stroke="#159BC8" stroke-width="0.5" stroke-linejoin="round" d="
+    M 171 43
+    L 187 54
+    L 204 74
+    L 280 75
+    L 198 167
+    L 238 207
+    L 341 206
+    L 340 174
+    L 238 173
+    L 340 59
+    L 340 43 Z"/>
+  <text x="190" y="270" text-anchor="middle" fill="#F5F7FA" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="2.2">DADOS • AUTOMAÇÃO • IA</text>
+</svg>
